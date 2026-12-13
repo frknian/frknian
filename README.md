@@ -1,15 +1,29 @@
-# Furkan İnan
-I’m a mathematics student building tools for learning, productivity, and security. My projects range from mobile-first web apps to desktop tools with their own processing engines.
-## Featured projects
-### [StudentDashboard](https://github.com/frknian/studentdashboard)
-A mobile-first app for private tutoring. Teachers can schedule lessons, track assignments and payments, and share progress with families. The same project includes separate views for teachers, students, and parents.  
-**Stack:** Next.js, TypeScript, Firebase, PWA
+<h1 align="center">Furkan İnan</h1>
+<p align="center"><strong>I build tools that make learning easier.</strong></p>
+<p align="center">Mathematics · Android development · Applied AI &amp; security</p>
+
+## Currently building: Satırla
+
+> [!NOTE]
+> **Read in English without leaving the page.** Tap a word in a PDF to see its Turkish meaning, then save it as a card for review.
+>
+> **Android** · Kotlin · Jetpack Compose · Local-first
+
+## Selected work
+
 ### [Planorth](https://github.com/frknian/planorth)
-A study planner that picks one meaningful next action based on deadlines, weekly availability, and priorities. It combines learning roadmaps with a focus timer and a record of completed work. The repo includes an architecture overview and documentation in English and Turkish.  
-**Stack:** Next.js, TypeScript, Firebase
-### [İndirme Yöneticisi](https://github.com/frknian/indirme-yoneticisi)
-A cross-platform download manager with resumable, segmented downloads. The Dart download engine is separate from the Flutter UI and can also be used from the command line.  
-**Stack:** Dart, Flutter
-## More projects
-- **[CyberPath](https://github.com/frknian/CyberPath)** — A local-first cybersecurity career explorer with role comparisons, skill maps, and progress tracking. The web and desktop versions share the same interface. *Next.js, TypeScript, Tauri*
-- **[Code Practice](https://github.com/frknian/code-practice)** — A desktop app with 661 story-based exercises across 11 programming languages. Learners write and test code in the app. *Python, Tkinter*
+Turns a weekly study plan into one clear next action. Learning roadmaps, focus sessions, and a record of completed work.  
+`Next.js` `TypeScript` `Firebase`
+
+### [StudentDashboard](https://github.com/frknian/studentdashboard)
+A mobile-first workspace for private tutoring: schedule a lesson, assign practice, and track progress and payments.  
+`Next.js` `TypeScript` `Firebase` `PWA`
+
+### [CyberPath](https://github.com/frknian/CyberPath)
+A local-first career explorer for cybersecurity. Compare roles, map skills, and turn practice into a portfolio.  
+`Next.js` `TypeScript` `Tauri`
+
+## Also built
+
+- **[Download Manager](https://github.com/frknian/download-manager)** — A Flutter download manager with a separate Dart engine and resumable transfers.
+- **[Code Practice](https://github.com/frknian/code-practice)** — A Python desktop app with 661 story-based coding exercises in 11 languages.
